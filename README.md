@@ -37,7 +37,7 @@ If following the lesson's introspection requirement, after running the SQL DDL:
 npx prisma db pull
 ```
 
-Then compare the introspected schema with `prisma/schema.prisma`, preserving the model/field mappings and native date/time types. Run `npx prisma generate` again.
+Then compare the introspected schema with `prisma/schema.prisma`,preserving the model/field mappings and native date/time types. Run `npx prisma generate` again.
 
 ## Notes
 
